@@ -107,3 +107,19 @@ No dark mode variant — out of scope for this site.
 - **Imagery:** Illustrations/line-art for v1 (no real factory/product photos available yet).
 - **Language:** English only for v1.
 - **Stack:** Next.js (App Router) + Tailwind CSS, built as a static export (for Hostinger hosting).
+
+## Implemented Applications & Finishes
+
+- **11 Core Bag Applications (`src/data/catalog.ts`):** Flour Mill Bags, Rice Bags, Millets Packing Bags, Fried Gram Bags, Cattle Feed Bags, Fertilizer Bags, Chemical Bags, SEM Powder Bags, Rubber Bags, Rubber Balls Packaging, and Textile Bags.
+- **3 Woven Finishes (`src/components/BagFinishPreview.tsx`):** PP Woven Laminated, PP Woven Unlaminated, and Multicolor Printed Woven.
+- **Brand Mark (`src/components/SnpsLogo.tsx`):** Fisheye-contoured vector oval mark matching the physical `#002470` SNPS stamp.
+- **Surface Texture (`src/app/globals.css`):** Subtle `.bg-woven-light` and `.bg-woven-dark` cross-hatch patterns referencing woven polypropylene fabric.
+
+## Factory Photography Checklist (For Real Imagery Replacement)
+
+1. **Wide Factory & Exterior:** Kappalur plant signage, circular weaving looms in operation, baled inventory stacks.
+2. **Finish Macro Shots:** Close-ups of unlaminated weave texture, laminated moisture-barrier sheen, and multicolor printed sacks.
+3. **11 Individual Product Shots:** Clean, consistent flat-lay or upright filled bags for each application.
+4. **Process & Dispatch:** Tape extrusion spools, bottom stitching seams, and lorry/tempo dispatch loading.
+
+
